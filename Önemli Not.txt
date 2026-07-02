@@ -1,0 +1,1 @@
+Projeyi çalıştırmadan önce .env dosyası oluşturun ve içine GEMINI_API_KEY ve POLLINATIONS_API_KEY yazın.
